@@ -1,0 +1,39 @@
+class Vehicle {
+
+    String brand;
+    int speed;
+
+    void start() {
+        System.out.println("Vehicle started");
+    }
+
+    void stop() {
+        System.out.println("Vehicle stopped");
+    }
+}
+class Car extends Vehicle {
+
+    void openTrunk() {
+        System.out.println("Trunk opened");
+    }
+}
+class Bike extends Vehicle {
+
+    void kickStart() {
+        System.out.println("Bike kick started");
+    }
+}
+public class Main13 {
+    public static void main(String[] args) {
+
+        Car c = new Car();
+        c.start();       
+        c.openTrunk();   
+        c.stop();        
+
+        Bike b = new Bike();
+        b.start();     
+        b.kickStart();   
+        b.stop();       
+    }
+}
